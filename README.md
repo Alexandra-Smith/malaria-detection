@@ -17,13 +17,12 @@ The error metric is Mean Average Precision @ Intersection over Union(IoU) thresh
 
 ## Development
 
-Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
+Requires Python 3.13+ and [uv](https://docs.astral.sh/uv/).
 
     uv sync         # install dependencies
     uv run pre-commit install --hook-type pre-commit --hook-type commit-msg         # enable git hooks (once per clone)
 
-Commits must follow [Conventional Commits](https://www.conventionalcommits.org/)
-(for example `feat(data): add annotation schemas`); the hooks check this.
+Commits must follow [Conventional Commits](https://www.conventionalcommits.org/); the hooks check this.
 
 Run the checks manually:
 
