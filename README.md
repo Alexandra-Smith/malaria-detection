@@ -14,3 +14,20 @@ The images in the dataset were captured by placing a smartphone over a microscop
 There are 2 747 images in the train and 1 178 in the test set (without labels - get score from Zindi).
 
 The error metric is Mean Average Precision @ Intersection over Union(IoU) threshold -0.5.
+
+## Development
+
+Requires Python 3.11+ and [uv](https://docs.astral.sh/uv/).
+
+    uv sync         # install dependencies
+    uv run pre-commit install --hook-type pre-commit --hook-type commit-msg         # enable git hooks (once per clone)
+
+Commits must follow [Conventional Commits](https://www.conventionalcommits.org/)
+(for example `feat(data): add annotation schemas`); the hooks check this.
+
+Run the checks manually:
+
+    uv run ruff check . --fix
+    uv run ruff format .
+    uv run mypy
+    uv run pytest
