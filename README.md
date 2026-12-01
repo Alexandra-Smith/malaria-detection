@@ -4,6 +4,15 @@ This project follows the [Lacuna Malaria Detection Challenge](https://zindi.worl
 
 Can parasites and blood cells be categorised in microscopic images from malaria patients?
 
+## Status
+
+🚧 **Work in progress.**
+- [x] Project skeleton, linting, type checking, tests, pre-commit
+- [ ] Data loading and validation
+- [ ] Model interface and baseline detector
+- [ ] Training, evaluation and experiment tracking
+- [ ] Docker and CI
+
 ## Background
 
 ## Data
