@@ -31,3 +31,9 @@ repos:
         language: system
         types: [python]
         pass_filenames: false
+
+  - repo: https://github.com/kynan/nbstripout
+    rev: 0.9.2
+    hooks:
+      - id: nbstripout
+        exclude: ^notebooks/Lacuna_Malaria_Detection_Challenge_Starter\.ipynb$ # keep Zindi starter notebook unchanged
