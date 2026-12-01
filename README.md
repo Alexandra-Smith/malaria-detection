@@ -4,6 +4,8 @@ This project follows the [Lacuna Malaria Detection Challenge](https://zindi.worl
 
 Can parasites and blood cells be categorised in microscopic images from malaria patients?
 
+[![CI-pipeline](https://github.com/Alexandra-Smith/malaria-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/Alexandra-Smith/malaria-detection/actions/workflows/ci.yml)
+
 ## Status
 
 🚧 **Work in progress.**
