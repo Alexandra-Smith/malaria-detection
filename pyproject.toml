@@ -23,6 +23,7 @@ dev = [
 [tool.ruff]
 line-length = 100
 src = ["src", "tests"]
+extend-exclude = ["notebooks/Lacuna_Malaria_Detection_Challenge_Starter.ipynb"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]   # add docstring/annotation rules later
