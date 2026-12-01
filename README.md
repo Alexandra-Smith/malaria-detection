@@ -26,16 +26,11 @@ The error metric is Mean Average Precision @ Intersection over Union(IoU) thresh
 
 ## Development
 
-Requires Python 3.13+ and [uv](https://docs.astral.sh/uv/).
+Requires Python 3.13+ and [uv](https://docs.astral.sh/uv/) and make.
 
-    uv sync         # install dependencies
-    uv run pre-commit install --hook-type pre-commit --hook-type commit-msg         # enable git hooks (once per clone)
+    make install      # install dependencies and enable git hooks (once per clone)
+    make format       # auto-fix lint issues and format code
+    make check        # lint, type check and run tests, confirm everything passes
 
-Commits must follow [Conventional Commits](https://www.conventionalcommits.org/); the hooks check this.
-
-Run the checks manually:
-
-    uv run ruff check . --fix
-    uv run ruff format .
-    uv run mypy
-    uv run pytest
+Individual steps: `make lint`, `make typecheck`, `make test`.
+Commits must follow [Conventional Commits](https://www.conventionalcommits.org/).
